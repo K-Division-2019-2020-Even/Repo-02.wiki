@@ -121,6 +121,174 @@ With Ultra High Speed machines, these are known as divided weight machines and t
    debris such as rocks, screws and small bolts. This reduces the need to sweep or dust mop prior to scrubbing, although 
    it is still a good idea if possible.
 
+   Working principle When the machine is pushed, either forward or reverse, the side wheel activates the main brush and, 
+   in addition, a drive shaft connected to the vacuum-fan which enables  the suction of dust during the cleaning job.
+   The sweeper is equipped with a cartridge filter, which is made of polyester, to retain small particles of dust.      
+   The filter is washable and can be easily removed for maintenance purpose or eventual replacement. We have designed
+   a manual sweeper integrated  by a vacuum system completely  free from batteries, engines or cables, to guarantee ease 
+   of use, value for money and respect for ecology
+
+  FIELDS OF APPLICATION
+  industrial sites, communities and vicinities, schools, offices,religious buildings, hospitals, public buildings, 
+  airports, ports, shopping malls, logistical depots, cleaning companies, and multi services.
+  SUITABLE CLEANING SURFACES
+  ceramics, marble, cement/concrete, linoleum, non-slip surfaces, porcelain tiling, and many other dirty conditions.
+   
+  |TECHNICAL SPECIFICATIONS  |  101 |   151 |
+  |------|---|---|
+  |Sweeping path with side brush| 700 mm| 700 mm|
+  |Sweeping path only main brush  |500 mm |500 mm|
+  |Cleaning capacity |2.100 sq/m/h| 2.100 sq/m/h|
+  |Capacity of main dirt container| 26 Lt |26 Lt|
+  |Capacity of rear dirt container| 4 Lt |4 Lt|
+  |Patented vacuuming/filtering system| - |yes|
+  |Filter type| - |washable cartridge|
+  |Weight |24,5 kg |25,5 kg|
+  |Size |1.296 x 824 x 937 h| 1.296 x 824 x 937 h|
+
+ 
+FEATURES
+• 100% ECO-FRIENDLY • 100% OPERATOR FRIENDLY,SUITABLE FOR A VARIETYOF APPLICATIONS
+• COMPLETELY NOISELESS • AGILE IN NARROW AREAS • FAST AND ECONOMICAL • THE ONLY MANUAL SWEEPER FEATURING A 100% CORDLESS,
+ BATTERY FREE “SWEEP & VACUUM” SYSTEM
+• WORKS JUST AS WELL OVER HARD OR SOFT FLOORS,INDOOR OR OUTDOOR.
+• IDEAL FOR THE DUST FREE SWEEPING OF YARDS,PARKS, CONDOS, SPORTS CLUBS, PARKING LOTS, WAREHOUSES...
+
+Fully automatic and Semi-Automatic machines available in the market are of high ranges and
+high weights. So, keeping the focus on weight as well as cost, they are not affordable to all
+such as organization committee of hotels, hospitals, hostels. Hence, there is need to design
+and develop a floor cleaning machine which is multi use and cost effective.
+In some places such as bus stations, temple halls, byres the floors are not regularly cleaned
+due to non-availability of machines. There is no machine in the markets which can be used on
+smooth as well as rough surface floors. Considering weight criteria, machine assembly,
+handling the machine is very flexible. This machine is affordable to all because of its uses and
+cost.
+Main mottos of research are:
+ To reduce the human efforts.
+ To increase the effectiveness of cleaning the floors.
+
+For this machine speed reduction by belt and pulley mechanism is used. Later 3D
+modeling and simulation was carried out using CATIA software. The CATIA tool is used to
+determine the basic structure of machine, weight, working visualization of machine.
+Then to clean the floors, sponge is fixed by nut and bolts into the bracket. In case of
+cleaning of byres brushes are fixed. The bracket is fixed onto the shaft.
+5 kg load is applied onto the bracket so that while revolving it sponge will rub the floor
+very cleanly.
+
+
+ image 13
+
+
+Considering Ergonomics position of handle is fixed. To ease of operation 1 switch is
+provided on the handle. Almost for the all parts of machine Mild steel is chosen. It is also
+beneficial in terms of cost and availability. 
+
+
+image 15
+
+3. BODY PARTS
+Motor
+1 HP, 230 V, 2.5A, 1440 RPM Induction motor is used. It gives sufficient torque at 360 RPM
+which is required to rotate the bracket loaded by 5 kg. Basically there is torque requirement of
+16 N-M to revolve the bracket without getting any load. This motor gives torque of 19 N-M at
+the speed of 360 RPM.
+Speed Reduction Step
+In this part a pulley of 2” is fixed to the motor shaft and another pulley of 8” is fixed on the
+main shaft. Also on this shaft a bracket is fixed.
+Main Shaft
+The shaft on which bigger pulley is fixed is called main shaft. Also on this shaft bracket is
+mounted. So as shaft rotates the bracket also rotates with same speed.
+Bracket
+It is clamping of cleaning material. There are 2 such brackets. On the first bracket sponge is
+clamped and on the other bracket brushes are clamped with the help of nut and bolts.
+Tank
+It stores the water in it. While doing wet cleaning it provides water as per the requirement.
+Switch Board
+It is fixed onto the handle. It is used to start and stop the machine as per operator’s wish.
+Telescopic Arm
+It’s a front part of machine on which small DC motor of 350 RPM, 24 v DC, High torque
+motor is mounted to revolve smaller sponge bracket. This functional arm is specifically used
+to clean corners and area beneath cupboard, cot, etc.
+Wheels
+Here 4” fiber wheels are used. Their load carrying capacity is around 100 kg. Rubber is
+wounded on their periphery for avoiding slippage.
+Frame
+It is a Main part of machine which holds all other parts on it. It is made up of mild steel
+because is satisfies all the conditions required. Also it is easily available in the market.
+
+image 17
+
+|Sr.No.|Componentname|Specification|Qty|
+|---|------|-------|----|
+|1| Tank| 314 x 334 mm |1|
+|2 |Motor |150 x 200 mm |1|
+|3| Handle | 16 x 500 mm |1|
+|4 |Belt| A 39 |1|
+|5 |Wheels| 100 kg load carrying capacity| 4|
+|6 |Bracket |3 clamp bracket |2|
+|7| Sponge/ brush |140 x 50 x 82 mm| 3/3|
+|8 |Bigger pulley | 203 x 20 mm| 1|
+|9 |Telescopic arm |50 x 500 mm |1|
+|10| Frame| 16 mm| 1|
+|11| Bearings| 15 mm designation 61802 |2|
+|12 |Plates |300 x 75 x 8 mm |3|
+|13|DC motor and sponge assembly|24 v , 360 RPM| 1|
+|14|Base plate of motor|250 x 144 x 50 mm |1|
+|15| Water Nozzle| -| 1|
+
+ Principle
+Speed and torque are inversely proportional to each other. That means if speed gets reduces,
+then torque gets increased so as to get same power output.
+
+2. Working
+Torque required to revolve the bracket is about16 N-M. Motor gives 4.94 N-M at 1440 RPM.
+A smaller pulley is fixed on the motor shaft and bigger pulley is fixed on the main shaft so
+that speed is reduced to 360 RPM and torque is increased up to 19 N-M. Hence motor will run
+without getting any load on it. 
+
+
+###  DESIGN CALCULATIONS
+ Torque requirement and selection of motor
+Coefficient of friction in between sponge/ brush and floor = 0.8
+Load on the bracket =5 kg and diameter of bracket=40 cm
+Torque required= F x R = (0.8 x 5 x 9.81) x 0.4 = 16.87 N –M
+Formula P= 2πNT / 60
+Where,
+P= Power
+N= Speed in RPM
+T = Torque
+ 1 hp motor torque = 4.94 N-M at 1440 RPM.
+ Then at 360 RPM Torque will be19.78 N-M.
+ Hence, here 1 hp motor at 360 RPM can be used.
+Selection of Belt
+Smaller pulley =2” =5.08 cm
+Bigger pulley = 8” = 20.32 cm
+Center distance (C) = 28 cm
+Formula for length of belt = 2C + π (D+d)/2 + ((D-d) *(D-d)) / 4C
+Where, D= Diameter of bigger pulley, d= Diameter of smaller pulley
+Hence, Length of belt is = 97.97 cm
+Referring the table no.13.24 from the book ‘Design of Machine Elements’ by V. B.
+Bhandari, we select belt A-39. (Width=13 mm, Thickness = 8 mm)
+
+Selection of Bearing
+Radial force (Fr) = 97.33 N
+Axial force (Fa) = (weight of shaft and pulley) x 9.81 = 2 x 9.81 = 19.62 N
+Effective force (P) = X.Fr + Y.Fa
+Let X = 0.56 and Y = 1.5
+Hence effective force (P) = 83.93 N
+Life in million revolutions (L10) = (60 x N x life in hours) / 1 millon
+                                  = (60 x 360 x 30000) / 1 million = 648
+Dynamic load carrying capacity(C) = effective force x 10଴.ଷଷଷ =726.28 N.
+Referring the table no.15.5 from the book ‘Design of Machine Elements’ by V.
+B. Bhandari. We can select bearing 61802 which is having following,
+C =1560 N, static load carrying capacity (CO) = 815 N
+Fa/CO =0.025 and Fa/ Fr =0.2015 after taking reference from the table 15.5 from
+B. Bhandari book, Fa/Fr ≤ e.
+Hence, from same table 15.5 take X = 1 and Y = 0
+Effective load = 97.33 N
+C = 97.33 x 640଴.ଷଷ = 842.24 < 1560 N
+Hence, for 15 mm diameter bearing with designation 61802 can be used. 
+
 
 
 ### 3. Square Oscillating Floor Scrubber 
@@ -129,5 +297,37 @@ With Ultra High Speed machines, these are known as divided weight machines and t
    closer to walls and in corners. The high speed motion and down pressure also allow this style of floor scrubber head to 
    be useful for removing floor finish from vinyl composite tile and well as prepare wood floors for refinishing. A 
    specialized, abrasive pad is used for these procedures.
+
+Our easy-to-use Square Strip Machines easily strip floors without the use of any chemicals. Save money and the environment by using our oscillating / orbital floor machines with heavy duty motors and square shape to easily reach into corners, unlike many round machines. Our Square Strip machine also has an optional dust control kit to reduce airborne dust and contaminants.
+
+The Square Strip Mini is the most versatile Orbital Floor Machine available today. By design, this floor machine is truly safe for use by any person regardless of experience.
+
+Operating the Square Strip Mini is as simple as point and go
+Full floating head - eliminates all torques and operator fatigue
+The ultra quiet motor powers this 107 lb. unit effortlessly, quietly, and with the highest degree of safety
+The safest oscillating floor machine available today
+Virtually free of machine vibration
+
+
+Easy to use
+The Square Strip Mini is very easy to use. A new operator of the machine can become proficient within minutes , unlike the hours a conventional rotary floor machine takes to become acquainted with. 
+
+Reduce slip and fall accidents
+The Square Strip Mini has the ability to dry scrub several layers of finish off the floor without the use of water or chemicals. This Green Process will reduce slip and fall accidents for both workers and occupants.
+
+It's fast
+The Square Strip Mini can scrub/strip up to 1,800 square feet of flooring an hour under normal conditions.
+
+Proven technology
+Square Strip Mini - Oscillating / Orbital Floor Machine is designed to scrub and strip floors using orbital technology. The Square Strip Mini is a versatile, oscillating / orbital floor machine that is very aggressive and easy to use, by eliminating side-to-side torque as with a conventional rotary floor machine.
+
+It's dry
+The Square Strip Mini utilizes a dry chemical free process to prepare tile flooring to be re-finished. The Dry Strip Process uses the specially engineered Surface Preparation Pads (10" x 14" rectangular pads) and easily removes surface finish in preparation for recoating.
+No more lifted or "popped" tiles due to overuse of water and flooded floors.
+The ideal machine when you need to strip/scrub "half a hallway."
+Built-in dust control port.
+Chemical Free.
+The ideal machine for use in confined spaces- patient rooms, small classrooms, restrooms, kitchen floors and more.
+The Square Strip Mini, when used dry, does not remove all the floor finish. In most cases this machine will remove between 85-95 percent of the floor finish allowing for a quick, fast and easy re-coat.
 
  
