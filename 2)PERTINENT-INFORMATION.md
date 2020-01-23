@@ -25,6 +25,7 @@ There are four automatic floor scrubber heads:
 ![Disk image](https://github.com/K-Division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(3).png)
 
 
+
 Along with vacuum cleaners, rotary cleaning machines are the most common machines used by cleaning operatives throughout the industry. They could be accurately described as the workhorses of the industry, given the range of tasks they can be used to perform.
 
 Although they may all look similar, the specifications of the different type of rotary machines will dictate their suitability for certain tasks. For instance, machines that rotate at slower speeds are more suitable for scrubbing tasks, whereas the faster machines are more suited to floor polishing procedures.
