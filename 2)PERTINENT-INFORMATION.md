@@ -29,6 +29,7 @@ There are four automatic floor scrubber heads:
 Along with vacuum cleaners, rotary cleaning machines are the most common machines used by cleaning operatives throughout the industry. They could be accurately described as the workhorses of the industry, given the range of tasks they can be used to perform.
 
 
+
 Although they may all look similar, the specifications of the different type of rotary machines will dictate their suitability for certain tasks. For instance, machines that rotate at slower speeds are more suitable for scrubbing tasks, whereas the faster machines are more suited to floor polishing procedures.
 
 The Principles of Rotary Cleaning
@@ -86,12 +87,33 @@ Bonnet Mop - FloorsWith hard floor bonnet cleaning the rotary machine should hav
 The cleaning technique here is different to carpets. The bonnet is put onto the drive board in a dry state, and dampened by feeding water through from the solution tank. Only sufficient cleaning solution should be fed to the bonnet, and as the bonnet dries out more solution can be fed through. If done correctly the floor should be air dried in two or three minutes.
 
  
+Types of Machine
+
+As previously stated, although the rotary machines may look similar, they do perform a number of separate tasks, depending on their individual properties. In this section we will look at the various types of machines available.
+
+Single Brush Machines
+
+Single brush machines have, as the name implies, a single rotating drive pulley driven, powered by an electric motor. The drive pulley itself can be driven via a belt linking it to the rotor of the motor or through a gearbox.
+
+All machines apart from the Ultra High Speed machines are designed to be used in conjunction with drive brushes, abrasive pads and a wide range of other accessories and assemblies. Ultra High Speed machines, due to their speed configuration tend to be fitted with a fixed drive board which is not removed after use.
+
+The working width of these machines can vary from 28 to 60 cm and the speed at which it is driven falls into one of the following categories:
+
+• Slow or Standard Speed 120 - 250 rpm
+
+• High Speed 260 - 360 rpm
+
+• Super Speed 370 - 490 rpm
+
+• Ultra High Speed 500 - 2000+ rpm
+
+As a general rule, machines in the Standard, High and Super Speed categories, will tend to be swing machines which are operated in a side to side motion. They will have a head weight on the floor of anything between 20 to 45 kilos, depending on working diameter, size and weight of motor and general construction of the machine. The machines operate on the principal that at a point of equilibrium or in a horizontal position to the floor the machine will ‘hover’ in the same spot. By gently raising the handle the machine will move to the right, and by gently lowering the handle the machine will move to the left. It is a combination of this slight upward and downward movement on the handle that allows the machine to swing in a side to side action.
+
+Orbis_2000_-_20_inch-500x500
+
+With Ultra High Speed machines, these are known as divided weight machines and tend to be operated in a straight line method. In order to facilitate these higher speeds the rear wheels will be in contact with the floor when in use and possibly the machine will also have a front or central castor wheel to give further ease of mobility. Ultra High Speed machines usually have a pad pressure of between 3 to 9 kilos, depending on the diameter and speed of the machine. This is why they are particularly effective in polishing or burnishing hard floor surfaces, but cannot be used for more aggressive cleaning methods such as scrubbing or stripping.
 
 
-
- 
-
- 
 
 ### 2. Cylindrical style floor scrubber
    Using counter rotating tube style brushes that rotates perpendicular to the floor, cylindrical floor scrubbers clean 
