@@ -20,6 +20,9 @@ There are four automatic floor scrubber heads:
   The  most common ,disk style floor srcubbers use a circular motion with a round pad or brush to agitate a cleaning 
   solution against the floor to release soils.Disk floor srcubber heads work best on smoot floors.
 
+
+  
+![Disk image](https://github.com/K-Division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(3).png)
 ### 2. Cylindrical style floor scrubber
    Using counter rotating tube style brushes that rotates perpendicular to the floor, cylindrical floor scrubbers clean 
    rough or uneven surfaces. Cylindrical brushes usually have a collection tray behind the brushes that can pick up larger 
