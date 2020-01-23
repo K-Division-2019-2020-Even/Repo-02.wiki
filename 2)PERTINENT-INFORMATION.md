@@ -149,12 +149,19 @@ With Ultra High Speed machines, these are known as divided weight machines and t
  
 FEATURES
 • 100% ECO-FRIENDLY
+
 • 100% OPERATOR FRIENDLY,SUITABLE FOR A VARIETYOF APPLICATIONS
+
 • COMPLETELY NOISELESS 
+
 • AGILE IN NARROW AREAS 
+
 • FAST AND ECONOMICAL 
+
 • THE ONLY MANUAL SWEEPER FEATURING A 100% CORDLESS,BATTERY FREE “SWEEP & VACUUM” SYSTEM
+
 • WORKS JUST AS WELL OVER HARD OR SOFT FLOORS,INDOOR OR OUTDOOR.
+
 • IDEAL FOR THE DUST FREE SWEEPING OF YARDS,PARKS, CONDOS, SPORTS CLUBS, PARKING LOTS, WAREHOUSES...
 
 Fully automatic and Semi-Automatic machines available in the market are of high ranges and
@@ -190,8 +197,9 @@ beneficial in terms of cost and availability.
 image 15
 
 3. BODY PARTS
-Motor
-1 HP, 230 V, 2.5A, 1440 RPM Induction motor is used. It gives sufficient torque at 360 RPM
+
+ 
+Motor 1 HP, 230 V, 2.5A, 1440 RPM Induction motor is used. It gives sufficient torque at 360 RPM
 which is required to rotate the bracket loaded by 5 kg. Basically there is torque requirement of
 16 N-M to revolve the bracket without getting any load. This motor gives torque of 19 N-M at
 the speed of 360 RPM.
