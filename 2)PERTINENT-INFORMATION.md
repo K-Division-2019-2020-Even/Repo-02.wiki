@@ -23,6 +23,74 @@ There are four automatic floor scrubber heads:
 
   
 ![Disk image](https://github.com/K-Division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(3).png)
+
+
+Along with vacuum cleaners, rotary cleaning machines are the most common machines used by cleaning operatives throughout the industry. They could be accurately described as the workhorses of the industry, given the range of tasks they can be used to perform.
+
+Although they may all look similar, the specifications of the different type of rotary machines will dictate their suitability for certain tasks. For instance, machines that rotate at slower speeds are more suitable for scrubbing tasks, whereas the faster machines are more suited to floor polishing procedures.
+
+The Principles of Rotary Cleaning
+
+Therefore, it is crucial that the correct machine is chosen to carry out any given task efficiently. The most common varieties of machine used have a single rotating head, onto which can be attached brushes, pads, bonnet mops, sanding discs and scarifying assemblies (more on these later).
+
+The head itself is driven by an electric motor or, in the case of non-electric versions, propane and petrol. The power is transmitted to the rotating head in one of the following ways:
+
+Direct drive - where the motor is situated directly above the head with the power being transmitted by means of a gear box.
+
+Belt drive - where the motor is situated off centre or the rear of the rotating head with the head itself being driven by a drive belt.
+
+The Range of Tasks Performed
+
+Scrubbing
+
+Impacted soil deposits can be removed from hard floors by scrubbing, which requires the use of a suitable cleaning solution in conjunction with the machine. Brushes or a suitably graded abrasive pad can be used to dislodge the soil once it has been softened by the cleaning solution.
+
+Burnishing
+
+The tips of a rotary brush or the surface of an abrasive pad will scratch and cut at the floor surface to create a smooth surface with a gloss finish. If this process is used on a floor that has had polish applied, it will lead to the removal of the surface layer of polish to achieve the same results.
+
+Spray Cleaning
+
+Again, like scrubbing, the rotary machine is used in conjunction with a cleaning solution. It differs from scrubbing in that a buffable detergent is used and it is applied using a trigger spray or pump up bottle spray in the form of a fine mist, which, when subjected the action of the machine, will leave a gloss film on the surface of the floor. This process can be used to maintain unpolished floors or to maintain the appearance of floor treated with polish.
+
+Buffing
+
+A soft grade abrasive pad is used to create a gloss finish on the floor. If a floor has been recently treated with wax, emulsion or seal finish, buffing will enhance the appearance of the floor by generating heat on the surface which will harden waxes and resins present in the newly laid polish.
+
+Spray Burnishing
+
+In essence, this is very similar to spray cleaning but the term is applied to the maintenance procedures required of floors where a buffable polish has been applied and the abrasive pad will remove soil along with the surface layer of polish to leave a glossy finish. Waxes and resins present in the product applied form part of the eventual finish, further enhancing the appearance of the floor.
+
+Scarifying
+
+This is the most aggressive way of removing impacted soil from a surface. A scarifying attachment is fitted to the machine that incorporates a series of sharp cutting tools that will remove soil deposits by means of a chisel like action.
+
+Light Sanding
+
+This can be done with the use of abrasive mesh discs used in conjunction with a slow speed machine. They can be used to lightly sand an uneven or damaged surface or strip back multiple layers of polish that cannot be removed by conventional stripping.
+
+Bonnet Mopping
+
+A cleaning process for carpets or hard floors using a standard speed rotary machine fitted with the appropriate bonnet mop. Each surface has its own particular technique and involves a surface-specific bonnet mop.
+
+Carpet
+
+Floor_Bonnet_Mop A carpet bonnet is manufactured from a mixture of polyester and viscose and is an extremely effective cleaning technique. For best results the carpet should first be vacuum cleaned and pre- sprayed to tackle any heavy soiling. A solution of the appropriate detergent is used to pre-soak the bonnet mop which is then wrung out before being used to "buff" the carpet.
+
+Hard Floors
+
+Bonnet Mop - FloorsWith hard floor bonnet cleaning the rotary machine should have a centre feed facility and be fitted with a solution tank A hard floors bonnet is manufactured from a mixture of nylon and high tensile nylon which ensures that it is hard wearing and the mop does not hold too much water. To distinguish it from carpet bonnets the hard surface bonnet generally contains easily identified coloured fleck, and has a mesh centre to allow water to feed through to the bonnet.
+
+The cleaning technique here is different to carpets. The bonnet is put onto the drive board in a dry state, and dampened by feeding water through from the solution tank. Only sufficient cleaning solution should be fed to the bonnet, and as the bonnet dries out more solution can be fed through. If done correctly the floor should be air dried in two or three minutes.
+
+ 
+
+
+
+ 
+
+ 
+
 ### 2. Cylindrical style floor scrubber
    Using counter rotating tube style brushes that rotates perpendicular to the floor, cylindrical floor scrubbers clean 
    rough or uneven surfaces. Cylindrical brushes usually have a collection tray behind the brushes that can pick up larger 
