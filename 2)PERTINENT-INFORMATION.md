@@ -122,6 +122,7 @@ With Ultra High Speed machines, these are known as divided weight machines and t
    it is still a good idea if possible.
 
 
+
 ### 3. Square Oscillating Floor Scrubber 
    Similar to the disk style, square oscillating floor scrubbers use a flat pad to scrub the floor. The difference is that 
    instead of spinning, it moves in a vibrating motion at a much faster speed. The square design allows for cleaning 
