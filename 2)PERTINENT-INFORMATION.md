@@ -891,3 +891,27 @@ Finally, we have added an external source of the battery which we placed upon th
 
 
 
+Step 6: The Schematics and the Code:
+Make the connection as shown below:
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678314/fritzing_NcPyoF30TM.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+Our robot is Smartphone Controlled, thus you can control it using the GamePad app. The robot not only cleans the floor, but it also cleans the walls, adding an advantage to it
+
+
+
+Step 7: Conclusion
+With this, your DIY Smart Cleaning Robot is now ready to make the floor your mirror on the go!
+
+
+
+
+
+![](https://youtu.be/kFR5s2ZLiNw)
+
