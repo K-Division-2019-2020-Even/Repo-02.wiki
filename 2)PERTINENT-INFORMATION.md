@@ -98,19 +98,20 @@ Along with vacuum cleaners, rotary cleaning machines are the most common machine
 
 Although they may all look similar, the specifications of the different type of rotary machines will dictate their suitability for certain tasks. For instance, machines that rotate at slower speeds are more suitable for scrubbing tasks, whereas the faster machines are more suited to floor polishing procedures.
 
-The Principles of Rotary Cleaning
+**The Principles of Rotary Cleaning**
 
 Therefore, it is crucial that the correct machine is chosen to carry out any given task efficiently. The most common varieties of machine used have a single rotating head, onto which can be attached brushes, pads, bonnet mops, sanding discs and scarifying assemblies (more on these later).
 
 The head itself is driven by an electric motor or, in the case of non-electric versions, propane and petrol. The power is transmitted to the rotating head in one of the following ways:
 
-Direct drive - where the motor is situated directly above the head with the power being transmitted by means of a gear box.
+**Direct drive** - where the motor is situated directly above the head with the power being transmitted by means of a gear box.
 
-Belt drive - where the motor is situated off centre or the rear of the rotating head with the head itself being driven by a drive belt.
+**Belt drive** - where the motor is situated off centre or the rear of the rotating head with the head itself being driven by a drive belt.
 
 The Range of Tasks Performed
 
-Scrubbing
+**Scrubbing**
+
 
 ![](https://media1.picsearch.com/is?GPU7-BnRaOBL5fV1UUHvyqyh_CDOUx6RNsfNA8g9ufE&height=198)
 
@@ -127,7 +128,7 @@ Scrubbing
 
 Impacted soil deposits can be removed from hard floors by scrubbing, which requires the use of a suitable cleaning solution in conjunction with the machine. Brushes or a suitably graded abrasive pad can be used to dislodge the soil once it has been softened by the cleaning solution.
 
-Burnishing
+**Burnishing**
 
 ![](https://media1.picsearch.com/is?ZqL_C3PIpUNoTHjFWsFQp64zDybVlSBEAjTVTRYZXs4&height=260)
 
@@ -146,7 +147,7 @@ Burnishing
 
 The tips of a rotary brush or the surface of an abrasive pad will scratch and cut at the floor surface to create a smooth surface with a gloss finish. If this process is used on a floor that has had polish applied, it will lead to the removal of the surface layer of polish to achieve the same results.
 
-Spray Cleaning
+**Spray Cleaning**
 
 
 ![](https://media3.picsearch.com/is?STa6GJgZ7SQ2C6in5c-zbkTGQHua2odNLbWC8xHZsvk&height=341)
@@ -167,7 +168,7 @@ Spray Cleaning
 
 Again, like scrubbing, the rotary machine is used in conjunction with a cleaning solution. It differs from scrubbing in that a buffable detergent is used and it is applied using a trigger spray or pump up bottle spray in the form of a fine mist, which, when subjected the action of the machine, will leave a gloss film on the surface of the floor. This process can be used to maintain unpolished floors or to maintain the appearance of floor treated with polish.
 
-Buffing
+**Buffing**
 
 
 ![](https://media3.picsearch.com/is?dnczojxWMzbTvek2ZT1ao1WH9KtMvy8zw-sZuJtEEps&height=227)
@@ -185,11 +186,11 @@ Buffing
 
 A soft grade abrasive pad is used to create a gloss finish on the floor. If a floor has been recently treated with wax, emulsion or seal finish, buffing will enhance the appearance of the floor by generating heat on the surface which will harden waxes and resins present in the newly laid polish.
 
-Spray Burnishing
+**Spray Burnishing**
 
 In essence, this is very similar to spray cleaning but the term is applied to the maintenance procedures required of floors where a buffable polish has been applied and the abrasive pad will remove soil along with the surface layer of polish to leave a glossy finish. Waxes and resins present in the product applied form part of the eventual finish, further enhancing the appearance of the floor.
 
-Scarifying
+**Scarifying**
 
 
 ![](https://media3.picsearch.com/is?vJd_V1yJQ32pxXd6aJnZ7nYFZg3X9bKDae88aFOCtDw&height=156)
@@ -205,7 +206,7 @@ Scarifying
 
 This is the most aggressive way of removing impacted soil from a surface. A scarifying attachment is fitted to the machine that incorporates a series of sharp cutting tools that will remove soil deposits by means of a chisel like action.
 
-Light Sanding
+**Light Sanding**
 
 
 ![](https://media2.picsearch.com/is?wmRaYQWZnsOM_Jvm1RsIWxrfwutb83EEkB3brSRa4fU&height=168)
@@ -223,7 +224,7 @@ Light Sanding
 
 This can be done with the use of abrasive mesh discs used in conjunction with a slow speed machine. They can be used to lightly sand an uneven or damaged surface or strip back multiple layers of polish that cannot be removed by conventional stripping.
 
-Bonnet Mopping
+**Bonnet Mopping**
 
 ![](https://media5.picsearch.com/is?2k0gg97yrxyttclXeyAzSVhBsZbIHXTw1ckZTUfIlVc&height=224)
 
@@ -240,22 +241,22 @@ Bonnet Mopping
 
 A cleaning process for carpets or hard floors using a standard speed rotary machine fitted with the appropriate bonnet mop. Each surface has its own particular technique and involves a surface-specific bonnet mop.
 
-Carpet
+**Carpet**
 
 Floor_Bonnet_Mop A carpet bonnet is manufactured from a mixture of polyester and viscose and is an extremely effective cleaning technique. For best results the carpet should first be vacuum cleaned and pre- sprayed to tackle any heavy soiling. A solution of the appropriate detergent is used to pre-soak the bonnet mop which is then wrung out before being used to "buff" the carpet.
 
-Hard Floors
+**Hard Floors**
 
-Bonnet Mop - FloorsWith hard floor bonnet cleaning the rotary machine should have a centre feed facility and be fitted with a solution tank A hard floors bonnet is manufactured from a mixture of nylon and high tensile nylon which ensures that it is hard wearing and the mop does not hold too much water. To distinguish it from carpet bonnets the hard surface bonnet generally contains easily identified coloured fleck, and has a mesh centre to allow water to feed through to the bonnet.
+**Bonnet Mop **- FloorsWith hard floor bonnet cleaning the rotary machine should have a centre feed facility and be fitted with a solution tank A hard floors bonnet is manufactured from a mixture of nylon and high tensile nylon which ensures that it is hard wearing and the mop does not hold too much water. To distinguish it from carpet bonnets the hard surface bonnet generally contains easily identified coloured fleck, and has a mesh centre to allow water to feed through to the bonnet.
 
 The cleaning technique here is different to carpets. The bonnet is put onto the drive board in a dry state, and dampened by feeding water through from the solution tank. Only sufficient cleaning solution should be fed to the bonnet, and as the bonnet dries out more solution can be fed through. If done correctly the floor should be air dried in two or three minutes.
 
  
-Types of Machine
+**Types of Machine**
 
 As previously stated, although the rotary machines may look similar, they do perform a number of separate tasks, depending on their individual properties. In this section we will look at the various types of machines available.
 
-Single Brush Machines
+**Single Brush Machines**
 
 
 ![](https://media1.picsearch.com/is?nyLLB6VShEmWE7eTYnTzsw-MG5R9raqE7E8mRRMIV7o&height=284)
@@ -334,7 +335,7 @@ With Ultra High Speed machines, these are known as divided weight machines and t
    a manual sweeper integrated  by a vacuum system completely  free from batteries, engines or cables, to guarantee ease 
    of use, value for money and respect for ecology
 
-  FIELDS OF APPLICATION
+**  FIELDS OF APPLICATION**
   industrial sites, communities and vicinities, schools, offices,religious buildings, hospitals, public buildings, 
   airports, ports, shopping malls, logistical depots, cleaning companies, and multi services.
   SUITABLE CLEANING SURFACES
@@ -353,7 +354,7 @@ With Ultra High Speed machines, these are known as divided weight machines and t
   |Size |1.296 x 824 x 937 h| 1.296 x 824 x 937 h|
 
  
-FEATURES
+**FEATURES**
 
 • 100% ECO-FRIENDLY
 
@@ -381,8 +382,8 @@ smooth as well as rough surface floors. Considering weight criteria, machine ass
 handling the machine is very flexible. This machine is affordable to all because of its uses and
 cost.
 Main mottos of research are:
- To reduce the human efforts.
- To increase the effectiveness of cleaning the floors.
+* To reduce the human efforts.
+* To increase the effectiveness of cleaning the floors.
 
 For this machine speed reduction by belt and pulley mechanism is used. Later 3D
 modeling and simulation was carried out using CATIA software. The CATIA tool is used to
@@ -403,7 +404,7 @@ beneficial in terms of cost and availability.
 
 
 
-3. BODY PARTS
+3.** BODY PARTS**
 
  
 ![](https://media3.picsearch.com/is?RKBToP3PJKKCUomlD1gIBhFpDneWRMUu59W3mDT7koo&height=239)
@@ -434,7 +435,7 @@ main shaft. Also on this shaft a bracket is fixed.
 
 
 
-Main Shaft
+**Main Shaft**
 
 
 
@@ -482,7 +483,7 @@ because is satisfies all the conditions required. Also it is easily available in
 
 
 
-|Sr.No.|Componentname|Specification|Qty|
+|**Sr.No.**|**Componentname**|**Specification**|**Qty**|
 |---|------|-------|----|
 |1| Tank| 314 x 334 mm |1|
 |2 |Motor |150 x 200 mm |1|
