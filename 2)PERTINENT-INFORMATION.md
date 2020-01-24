@@ -9,7 +9,7 @@ The research and development of an autonomous mobile robot and a Manual Phone Ap
 The robot is designed keeping in mind following modules of operation:  cleaning mechanism  directional control with automatic obstacle avoidance    In time monitoring The cleaning is inspired from the conventional stages of any wiping or sweeping operation, which are blend with the design and placed in the operational order of working stages.it consist of four dedicated wipers that are attached to the platform. Among them, one of the wipers is cylindrical and the others are flat in geometry. The flat wipers are symmetrically placed at the bottom of the      Platform arranged in ‘V’ shape so as to ensure efficient cleaning and collection of dust. The roller wipers are placed at the end of the platform using proper links and a driver motor. The cleaning is made efficient using wet wiping system. This system employs a small bottle that carries water in it.  This ensures a complete cleaning of the surface. Only the wipers in the front are made wet. This ensures that the wiper from the back remove the water from the surface when sweeping again on the surface.   
 
 ##  The exisiting solutions for floor cleaning bot
-There are four automatic floor scrubber heads:
+There are three automatic floor scrubber heads:
 1.Disk  style floor srcubber.
 
 2.cylindrical style floor srcubber.
