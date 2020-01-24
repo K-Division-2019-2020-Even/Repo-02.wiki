@@ -12,17 +12,17 @@ The robot is designed keeping in mind following modules of operation:  cleani
 There are three automatic floor scrubber heads:
 1.Disk  style floor srcubber.
 
-2.cylindrical style floor srcubber.
+2.cylindrical style floor scrubber.
 
 3.square oscillating style scrubber.
 
-### 1. Disk style floor srcubber
-  The  most common ,disk style floor srcubbers use a circular motion with a round pad or brush to agitate a cleaning 
-  solution against the floor to release soils.Disk floor srcubber heads work best on smoot floors.
+### 1. Disk style floor scrubber
+  The  most common ,disk style floor scrubbers use a circular motion with a round pad or brush to agitate a cleaning 
+  solution against the floor to release soils.Disk floor scrubber heads work best on smooth floors.
 
 
   
-![Disk image](https://github.com/K-Division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(3).png)
+![](javascript: void(0))
 
 
 
