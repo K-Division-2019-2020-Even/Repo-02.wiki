@@ -701,7 +701,7 @@ Blix Box
 
 
 
-
+![](https://hackster.imgix.net/uploads/attachments/659434/61pby065esl__sx679__tNr8sYwW5D.jpg?auto=compress%2Cformat&w=140&h=140&fit=fill&bg=ffffff)
 
 
 HC-05 Bluetooth Module
