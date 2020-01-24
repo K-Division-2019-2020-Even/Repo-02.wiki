@@ -21,19 +21,13 @@ A mall in Hubbali is facing a shortage of human labour to clean the floor.They w
 
 The research and development of an autonomous mobile robot and a Manual Phone Application Control prototype able to floor clean a room or even an entire house is not a trivial challenge. In order to tackle such a task, so that it could be completed in six weeks (the duration of the course), some simplifications and assumptions were made to the designers initial idea of an “ideal” autonomous/manual floor cleaner. In this way, some functional requirements that would improve the robot performance were not taking into account due either to their inherent complexity or to their mechanical implications.  These robots operate semi- or fully autonomously to perform services useful to the well-being of humans and equipment. With the aim of keeping our robot as simple as possible, while able to perform the initial goals, i.e. an autonomous floor cleaner robot able to randomly navigate through a room or a house with the minimum human assistance, the following specifications were found:  
 
- Obstacle  avoidance 
+ **Obstacle  avoidance**
 
+ **Collision  Detection**
 
+ **Wet cleaning**
 
- Collision  Detection 
-
-
-
-  Wet cleaning 
-
-
-
-   Semi automatic system 
+ **Semi automatic system**
 
 
 
@@ -45,17 +39,23 @@ The research and development of an autonomous mobile robot and a Manual Phone Ap
 
 The robot is designed keeping in mind following modules of operation:
 
-  cleaning mechanism  directional control with automatic obstacle avoidance .
+ * Cleaning mechanism  directional control with automatic obstacle avoidance .
 
-  In time monitoring The cleaning is inspired from the conventional stages of any wiping or sweeping operation, which are blend with the design and placed in the operational order of working stages.it consist of four dedicated wipers that are attached to the platform. Among them, one of the wipers is cylindrical and the others are flat in geometry. The flat wipers are symmetrically placed at the bottom of the      Platform arranged in ‘V’ shape so as to ensure efficient cleaning and collection of dust. The roller wipers are placed at the end of the platform using proper links and a driver motor. The cleaning is made efficient using wet wiping system. This system employs a small bottle that carries water in it.  This ensures a complete cleaning of the surface. Only the wipers in the front are made wet. This ensures that the wiper from the back remove the water from the surface when sweeping again on the surface. 
+  In time monitoring The cleaning is inspired from the conventional stages of any wiping or sweeping operation, which are blend with the design and placed in the operational order of working stages.it consist of four dedicated wipers that are attached to the platform. Among them, one of the wipers is cylindrical and the others are flat in geometry. The flat wipers are symmetrically placed at the bottom of the      Platform arranged in ‘V’ shape so as to ensure efficient cleaning and collection of dust. The roller wipers are placed at the end of the platform using proper links and a driver motor. The cleaning is made efficient using wet wiping system. This system employs a small bottle that carries water in it.  This ensures a complete cleaning of the surface. Only the wipers in the front are made wet. This ensures that the wiper from the back remove the water from the surface when sweeping again on the surface. 
 
 ##  The exisiting solutions for floor cleaning bot
 There are three automatic floor scrubber heads:
-1.Disk  style floor srcubber.
 
-2.cylindrical style floor scrubber.
 
-3.square oscillating style scrubber.
+**1.Disk  style floor srcubber.**
+
+
+**2.cylindrical style floor scrubber.**
+
+
+**3.square oscillating style scrubber.**
+
+
 
 ### 1. Disk style floor scrubber
  
