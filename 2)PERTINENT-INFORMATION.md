@@ -639,4 +639,85 @@ Chemical Free.
 The ideal machine for use in confined spaces- patient rooms, small classrooms, restrooms, kitchen floors and more.
 The Square Strip Mini, when used dry, does not remove all the floor finish. In most cases this machine will remove between 85-95 percent of the floor finish allowing for a quick, fast and easy re-coat.
 
+
+
+DIY Floor Cleaning Robot Using Arduino
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678244/blob_Lel3ZC3qY8.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/929854/starter_kit_C8XqtMOVf2.png?auto=compress%2Cformat&w=140&h=140&fit=fill&bg=ffffff)
  
+
+STEMpedia evive Starter Kit
+
+![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
+
+
+	
+DC Motor
+
+
+
+
+![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
+
+
+
+
+	
+Metal Servo
+
+
+
+
+![](https://4.imimg.com/data4/EA/ID/MY-655428/horizontal-centrifugal-pump-500x500.png)
+
+
+
+
+
+Water Pump
+
+
+
+
+![](https://d1xahwiwo4b49p.cloudfront.net/9396-large_default/samsung-icr18650-26f-18650-37v-2600mah-rechargeable-lithium-battery.jpg)
+
+
+Samsung 3.7V 2600 mAh Lithium Ion Battery
+
+
+
+![](https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDSTYLO-MECHANSTYL202247FF22523D/0..jpg)
+
+
+Blix Box
+
+
+
+
+
+
+HC-05 Bluetooth Module
+
+
+
+![](https://hackster.imgix.net/uploads/image/file/97100/ArdGen_Mega.jpg?auto=compress%2Cformat&w=140&h=140&fit=fill&bg=ffffff)
+
+
+
+Arduino Mega 2560 & Genuino Mega 2560
+
+
+
+
+
+
+
+
