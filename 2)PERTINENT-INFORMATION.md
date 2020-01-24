@@ -187,7 +187,7 @@ cleaning of byres brushes are fixed. The bracket is fixed onto the shaft.
 very cleanly.
 
 
- image 13
+
 
 
 Considering Ergonomics position of handle is fixed. To ease of operation 1 switch is
@@ -195,7 +195,7 @@ provided on the handle. Almost for the all parts of machine Mild steel is chosen
 beneficial in terms of cost and availability. 
 
 
-image 15
+
 
 3. BODY PARTS
 
