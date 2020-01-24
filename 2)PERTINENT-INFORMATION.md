@@ -16,9 +16,6 @@ A mall in Hubbali is facing a shortage of human labour to clean the floor.They w
 
 
 
-
-
-
 The research and development of an autonomous mobile robot and a Manual Phone Application Control prototype able to floor clean a room or even an entire house is not a trivial challenge. In order to tackle such a task, so that it could be completed in six weeks (the duration of the course), some simplifications and assumptions were made to the designers initial idea of an “ideal” autonomous/manual floor cleaner. In this way, some functional requirements that would improve the robot performance were not taking into account due either to their inherent complexity or to their mechanical implications.  These robots operate semi- or fully autonomously to perform services useful to the well-being of humans and equipment. With the aim of keeping our robot as simple as possible, while able to perform the initial goals, i.e. an autonomous floor cleaner robot able to randomly navigate through a room or a house with the minimum human assistance, the following specifications were found:  
 
  **Obstacle  avoidance**
@@ -718,6 +715,179 @@ Arduino Mega 2560 & Genuino Mega 2560
 
 
 
+### ABOUT THIS PROJECT
+
+
+While cleaning, getting to those nasty little unreachable spaces under the beds, tables, and sofas can be a big pain. Though small but smart vacuum cleaners are now out there, who wants to spend more than 500 bucks on them when you can make one all by yourself at home under 150 bucks!
+
+Yes, you heard us right! It IS possible for you to make your own cute little home cleaner that will scrub your floor and the walls clean with just a few clicks and taps on your Smartphone! Presenting to you the DIY easy to build Smart Cleaning Robot! Cleaning your home just got DIYfied! Happy Cleaning!
+
+
+Step 1: List of Things You Will Need:
+evive
+Acrylic Part: Base Plate
+HC05 Bluetooth Module
+Dual Shaft BO Motor
+Samsung 3.7V 2600 mAh Lithium Ion Battery
+30mm M3 (Female to Female)
+Blix Box
+Metal Servo Motor and Accessories
+12V 3W Water Pump
+Cable Ties
+Male to Female Jumper Cable 20cm
+
+
+Step 2: Making of the Smartphone Controlled Robot
+
+
+Firstly, we will be focusing on making the base of the robot first. As we want our robot to be controlled by just the click on your Smartphone, we need to bring Bluetooth Module in the frame too.
+
+So let’s begin with the assembly of the Smartphone Controlled Robot:
+
+First, take the base plate and to it connect the two Motor Mounts using M3 bolts and nuts.Onto this motor mounts, fix the DC Motors onto them. To this motor connect the wheels.
+
+
+![](https://hackster.imgix.net/uploads/attachments/678259/attaching_wheel_J3lgnunyHH.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+As we know, we at least need three points of contact, we’ll add one more by adding the castor wheel.
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678260/add_castor_wheel_R8zX9IKyeL.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+Onto this plate, we will mount evive. Finally, mount Bluetooth Module onto the evive. Thus, completing the base assembly
+
+
+![](https://hackster.imgix.net/uploads/attachments/678261/add_evive_UBuBF5NuRN.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+Step 3:The Floor Cleaner
+To assemble the flood Cleaner, we need a stable platform to fix it.
+
+We will start attaching another chassis on top of the robot using Standoffs. Once done with it, keep the assembly aside.
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678263/smartphone-controlle-robot_iUyy41GeBS.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+We need comparatively more space to assemble the cleaner, thus we will be combining two big blix pieces using connectors. Upon these, we will be mounting the cleaners
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678264/connectors_UZXGCQPTaI.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+Also, we need to connect this assembly with the robot, thus we will be adding one extra elongated assembly.
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678265/elongated-assembly_Zh9aNW5kWq.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
+
+Next, is assembling DC Motors as we will need to rotate our cleaners.
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678267/add-dc-motors_CeCx09uWn6.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
+We have wheels, upon these, we will glue the cloth to the wheels
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678268/cleaning-meachanism_SXdPlW0cqg.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
+Now attach these wheels to the Motor Shaft
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678270/cleaning-assembly_Tr8QuVbD53.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
+
+
+Step 4: Finishing It
+Lastly,
+
+Attach a metal servo on the bottom chassis.
+
+
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678272/adding-servo_sajsNnDWDG.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+And to its head, attach the elongated part of the cleaner assembly
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678275/combining-the-assembly_ThYzG8wfCB.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+Step 5: The Secret
+Now that we have a cloth that will clean the floor, we also need a mechanism that will spill the water on the floor to clean it.
+
+Thus, onto the chassis attach a bottle filled with water and place a water pump in it.
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678297/adding-water-pump_YPWTBIQ8ZI.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
+Now, through what will the water go out.
+
+Thus, we have a 3D printed sprayer. We have attached the sprayer to the blix assembly between the two cloths using Hot glue
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678311/add-water-shower_79nQoriufo.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+Finally, we have added an external source of the battery which we placed upon the chassis and is connected to evive
+
+
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/678313/adding-battery_Fgb29Gwpai.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 
 
