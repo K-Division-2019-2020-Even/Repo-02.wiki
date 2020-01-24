@@ -573,9 +573,34 @@ Hence, for 15 mm diameter bearing with designation 61802 can be used.
    be useful for removing floor finish from vinyl composite tile and well as prepare wood floors for refinishing. A 
    specialized, abrasive pad is used for these procedures.
 
+
+
+
+
+![](https://tse1.mm.bing.net/th?id=OIP.T8lzaMVZTqxq5aq6R4td1wHaEK&pid=Api&P=0&w=274&h=155)
+
+
+
+
 Our easy-to-use Square Strip Machines easily strip floors without the use of any chemicals. Save money and the environment by using our oscillating / orbital floor machines with heavy duty motors and square shape to easily reach into corners, unlike many round machines. Our Square Strip machine also has an optional dust control kit to reduce airborne dust and contaminants.
 
+
+
+
+![](https://tse2.mm.bing.net/th?id=OIP.8Run74f-KRZJ5aVQCsPlZgHaFp&pid=Api&P=0&w=196&h=150)
+
+
+
 The Square Strip Mini is the most versatile Orbital Floor Machine available today. By design, this floor machine is truly safe for use by any person regardless of experience.
+
+
+
+
+![](https://tse2.mm.bing.net/th?id=OIP.bYVxpzb6Y0va0Gm_vBNNHAHaHa&pid=Api&P=0&w=300&h=300)
+
+
+
+
 
 Operating the Square Strip Mini is as simple as point and go
 Full floating head - eliminates all torques and operator fatigue
@@ -586,6 +611,14 @@ Virtually free of machine vibration
 
 Easy to use
 The Square Strip Mini is very easy to use. A new operator of the machine can become proficient within minutes , unlike the hours a conventional rotary floor machine takes to become acquainted with. 
+
+
+
+
+![](https://tse2.mm.bing.net/th?id=OIP.jLqP_o8DH37UIwICEBY08QHaHa&pid=Api&P=0&w=300&h=300)
+
+
+
 
 Reduce slip and fall accidents
 The Square Strip Mini has the ability to dry scrub several layers of finish off the floor without the use of water or chemicals. This Green Process will reduce slip and fall accidents for both workers and occupants.
