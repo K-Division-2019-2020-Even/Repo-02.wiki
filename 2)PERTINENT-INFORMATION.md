@@ -276,6 +276,10 @@ With Ultra High Speed machines, these are known as divided weight machines and t
 
 
 
+![](https://tse1.mm.bing.net/th?id=OIP.MK4FLJmFe1b0qNvrfvT2EQAAAA&pid=Api&P=0&w=300&h=300)
+
+
+
 
    Using counter rotating tube style brushes that rotates perpendicular to the floor, cylindrical floor scrubbers clean 
    rough or uneven surfaces. Cylindrical brushes usually have a collection tray behind the brushes that can pick up larger 
@@ -510,7 +514,18 @@ Hence, for 15 mm diameter bearing with designation 61802 can be used.
 
 
 
-### 3. Square Oscillating Floor Scrubber 
+### 3. Square Oscillating Floor Scrubber
+
+
+
+![](https://tse3.mm.bing.net/th?id=OIP.R4N_METW87I5XxiEjUUKdgHaFX&pid=Api&P=0&w=223&h=162)
+
+
+
+![](https://tse1.mm.bing.net/th?id=OIP.L-NW-KR8YfUbtTMYOhQ2zQHaFT&pid=Api&P=0&w=214&h=155)
+
+
+ 
    Similar to the disk style, square oscillating floor scrubbers use a flat pad to scrub the floor. The difference is that 
    instead of spinning, it moves in a vibrating motion at a much faster speed. The square design allows for cleaning 
    closer to walls and in corners. The high speed motion and down pressure also allow this style of floor scrubber head to 
