@@ -17,12 +17,37 @@ There are three automatic floor scrubber heads:
 3.square oscillating style scrubber.
 
 ### 1. Disk style floor scrubber
-  The  most common ,disk style floor scrubbers use a circular motion with a round pad or brush to agitate a cleaning 
+ 
+
+![](https://media4.picsearch.com/is?SuZ61Bm79PfUxAG8HzKL0OmhJYK3xm_2E_u5ODwLatA&height=255)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ The  most common ,disk style floor scrubbers use a circular motion with a round pad or brush to agitate a cleaning 
   solution against the floor to release soils.Disk floor scrubber heads work best on smooth floors.
 
 
   
-![](javascript: void(0))
+
+
+
+
+
+
+
 
 
 
@@ -46,17 +71,76 @@ The Range of Tasks Performed
 
 Scrubbing
 
+![](https://media1.picsearch.com/is?GPU7-BnRaOBL5fV1UUHvyqyh_CDOUx6RNsfNA8g9ufE&height=198)
+
+
+
+
+
+
+
+
+
+
+
+
 Impacted soil deposits can be removed from hard floors by scrubbing, which requires the use of a suitable cleaning solution in conjunction with the machine. Brushes or a suitably graded abrasive pad can be used to dislodge the soil once it has been softened by the cleaning solution.
 
 Burnishing
+
+![](https://media1.picsearch.com/is?ZqL_C3PIpUNoTHjFWsFQp64zDybVlSBEAjTVTRYZXs4&height=260)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 The tips of a rotary brush or the surface of an abrasive pad will scratch and cut at the floor surface to create a smooth surface with a gloss finish. If this process is used on a floor that has had polish applied, it will lead to the removal of the surface layer of polish to achieve the same results.
 
 Spray Cleaning
 
+
+![](https://media3.picsearch.com/is?STa6GJgZ7SQ2C6in5c-zbkTGQHua2odNLbWC8xHZsvk&height=341)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Again, like scrubbing, the rotary machine is used in conjunction with a cleaning solution. It differs from scrubbing in that a buffable detergent is used and it is applied using a trigger spray or pump up bottle spray in the form of a fine mist, which, when subjected the action of the machine, will leave a gloss film on the surface of the floor. This process can be used to maintain unpolished floors or to maintain the appearance of floor treated with polish.
 
 Buffing
+
+
+![](https://media3.picsearch.com/is?dnczojxWMzbTvek2ZT1ao1WH9KtMvy8zw-sZuJtEEps&height=227)
+
+
+
+
+
+
+
+
+
+
+
 
 A soft grade abrasive pad is used to create a gloss finish on the floor. If a floor has been recently treated with wax, emulsion or seal finish, buffing will enhance the appearance of the floor by generating heat on the surface which will harden waxes and resins present in the newly laid polish.
 
@@ -66,13 +150,52 @@ In essence, this is very similar to spray cleaning but the term is applied to th
 
 Scarifying
 
+
+![](https://media3.picsearch.com/is?vJd_V1yJQ32pxXd6aJnZ7nYFZg3X9bKDae88aFOCtDw&height=156)
+
+
+
+
+
+
+
+
+
+
 This is the most aggressive way of removing impacted soil from a surface. A scarifying attachment is fitted to the machine that incorporates a series of sharp cutting tools that will remove soil deposits by means of a chisel like action.
 
 Light Sanding
 
+
+![](https://media2.picsearch.com/is?wmRaYQWZnsOM_Jvm1RsIWxrfwutb83EEkB3brSRa4fU&height=168)
+
+
+
+
+
+
+
+
+
+
+
+
 This can be done with the use of abrasive mesh discs used in conjunction with a slow speed machine. They can be used to lightly sand an uneven or damaged surface or strip back multiple layers of polish that cannot be removed by conventional stripping.
 
 Bonnet Mopping
+
+![](https://media5.picsearch.com/is?2k0gg97yrxyttclXeyAzSVhBsZbIHXTw1ckZTUfIlVc&height=224)
+
+
+
+
+
+
+
+
+
+
+
 
 A cleaning process for carpets or hard floors using a standard speed rotary machine fitted with the appropriate bonnet mop. Each surface has its own particular technique and involves a surface-specific bonnet mop.
 
@@ -92,6 +215,22 @@ Types of Machine
 As previously stated, although the rotary machines may look similar, they do perform a number of separate tasks, depending on their individual properties. In this section we will look at the various types of machines available.
 
 Single Brush Machines
+
+
+![](https://media1.picsearch.com/is?nyLLB6VShEmWE7eTYnTzsw-MG5R9raqE7E8mRRMIV7o&height=284)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Single brush machines have, as the name implies, a single rotating drive pulley driven, powered by an electric motor. The drive pulley itself can be driven via a belt linking it to the rotor of the motor or through a gearbox.
 
@@ -116,6 +255,28 @@ With Ultra High Speed machines, these are known as divided weight machines and t
 
 
 ### 2. Cylindrical style floor scrubber
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![](https://media4.picsearch.com/is?soEIDAWJdt-Zk98yyUgl9EYAWoc1T4BRqbq96FbSuaA&height=341)
+
+
+
+
+
+
    Using counter rotating tube style brushes that rotates perpendicular to the floor, cylindrical floor scrubbers clean 
    rough or uneven surfaces. Cylindrical brushes usually have a collection tray behind the brushes that can pick up larger 
    debris such as rocks, screws and small bolts. This reduces the need to sweep or dust mop prior to scrubbing, although 
@@ -200,6 +361,18 @@ beneficial in terms of cost and availability.
 3. BODY PARTS
 
  
+![](https://media3.picsearch.com/is?RKBToP3PJKKCUomlD1gIBhFpDneWRMUu59W3mDT7koo&height=239)
+
+
+
+
+
+
+
+
+
+
+
 Motor 1 HP, 230 V, 2.5A, 1440 RPM Induction motor is used. It gives sufficient torque at 360 RPM
 which is required to rotate the bracket loaded by 5 kg. Basically there is torque requirement of
 16 N-M to revolve the bracket without getting any load. This motor gives torque of 19 N-M at
@@ -207,10 +380,44 @@ the speed of 360 RPM.
 Speed Reduction Step
 In this part a pulley of 2” is fixed to the motor shaft and another pulley of 8” is fixed on the
 main shaft. Also on this shaft a bracket is fixed.
+
+
+
+
+
+
+
+
+
 Main Shaft
+
+
+
+![](https://media4.picsearch.com/is?vrAjo78Wyc7QMN6nzx8t6tr0osaWlrBwDNXqbN-WTHc&height=341)
+
+
+
+
+
+
+
+
+
 The shaft on which bigger pulley is fixed is called main shaft. Also on this shaft bracket is
 mounted. So as shaft rotates the bracket also rotates with same speed.
 Bracket
+
+
+
+
+
+
+
+
+
+
+
+
 It is clamping of cleaning material. There are 2 such brackets. On the first bracket sponge is
 clamped and on the other bracket brushes are clamped with the help of nut and bolts.
 Tank
@@ -228,7 +435,7 @@ Frame
 It is a Main part of machine which holds all other parts on it. It is made up of mild steel
 because is satisfies all the conditions required. Also it is easily available in the market.
 
-image 17
+
 
 |Sr.No.|Componentname|Specification|Qty|
 |---|------|-------|----|
