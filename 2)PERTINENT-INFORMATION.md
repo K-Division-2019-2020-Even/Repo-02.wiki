@@ -54,6 +54,9 @@ There are three automatic floor scrubber heads:
 
 
 
+
+
+
 ### 1. Disk style floor scrubber
  
 
@@ -124,6 +127,8 @@ The Range of Tasks Performed
 
 
 Impacted soil deposits can be removed from hard floors by scrubbing, which requires the use of a suitable cleaning solution in conjunction with the machine. Brushes or a suitably graded abrasive pad can be used to dislodge the soil once it has been softened by the cleaning solution.
+
+
 
 **Burnishing**
 
@@ -244,7 +249,7 @@ Floor_Bonnet_Mop A carpet bonnet is manufactured from a mixture of polyester and
 
 **Hard Floors**
 
-**Bonnet Mop **- FloorsWith hard floor bonnet cleaning the rotary machine should have a centre feed facility and be fitted with a solution tank A hard floors bonnet is manufactured from a mixture of nylon and high tensile nylon which ensures that it is hard wearing and the mop does not hold too much water. To distinguish it from carpet bonnets the hard surface bonnet generally contains easily identified coloured fleck, and has a mesh centre to allow water to feed through to the bonnet.
+**Bonnet Mop**  -FloorsWith hard floor bonnet cleaning the rotary machine should have a centre feed facility and be fitted with a solution tank A hard floors bonnet is manufactured from a mixture of nylon and high tensile nylon which ensures that it is hard wearing and the mop does not hold too much water. To distinguish it from carpet bonnets the hard surface bonnet generally contains easily identified coloured fleck, and has a mesh centre to allow water to feed through to the bonnet.
 
 The cleaning technique here is different to carpets. The bonnet is put onto the drive board in a dry state, and dampened by feeding water through from the solution tank. Only sufficient cleaning solution should be fed to the bonnet, and as the bonnet dries out more solution can be fed through. If done correctly the floor should be air dried in two or three minutes.
 
@@ -332,13 +337,12 @@ With Ultra High Speed machines, these are known as divided weight machines and t
    a manual sweeper integrated  by a vacuum system completely  free from batteries, engines or cables, to guarantee ease 
    of use, value for money and respect for ecology
 
-**  FIELDS OF APPLICATION**
-  industrial sites, communities and vicinities, schools, offices,religious buildings, hospitals, public buildings, 
+**FIELDS OF APPLICATION** industrial sites, communities and vicinities, schools, offices,religious buildings, hospitals, public buildings, 
   airports, ports, shopping malls, logistical depots, cleaning companies, and multi services.
   SUITABLE CLEANING SURFACES
   ceramics, marble, cement/concrete, linoleum, non-slip surfaces, porcelain tiling, and many other dirty conditions.
    
-  |TECHNICAL SPECIFICATIONS  |  101 |   151 |
+  |TECHNICAL SPECIFICATIONS  | 101 |   151 |
   |------|---|---|
   |Sweeping path with side brush| 700 mm| 700 mm|
   |Sweeping path only main brush  |500 mm |500 mm|
@@ -378,6 +382,8 @@ due to non-availability of machines. There is no machine in the markets which ca
 smooth as well as rough surface floors. Considering weight criteria, machine assembly,
 handling the machine is very flexible. This machine is affordable to all because of its uses and
 cost.
+
+
 Main mottos of research are:
 * To reduce the human efforts.
 * To increase the effectiveness of cleaning the floors.
@@ -401,7 +407,7 @@ beneficial in terms of cost and availability.
 
 
 
-3.** BODY PARTS**
+   **3.BODY PARTS**
 
  
 ![](https://media3.picsearch.com/is?RKBToP3PJKKCUomlD1gIBhFpDneWRMUu59W3mDT7koo&height=239)
@@ -498,11 +504,12 @@ because is satisfies all the conditions required. Also it is easily available in
 |14|Base plate of motor|250 x 144 x 50 mm |1|
 |15| Water Nozzle| -| 1|
 
- Principle
+ **Principle**
 Speed and torque are inversely proportional to each other. That means if speed gets reduces,
 then torque gets increased so as to get same power output.
 
-2. Working
+
+**Working**
 Torque required to revolve the bracket is about16 N-M. Motor gives 4.94 N-M at 1440 RPM.
 A smaller pulley is fixed on the motor shaft and bigger pulley is fixed on the main shaft so
 that speed is reduced to 360 RPM and torque is increased up to 19 N-M. Hence motor will run
@@ -638,7 +645,13 @@ The Square Strip Mini, when used dry, does not remove all the floor finish. In m
 
 
 
-DIY Floor Cleaning Robot Using Arduino
+
+
+
+
+
+
+### * DIY Floor Cleaning Robot Using Arduino
 
 
 
@@ -650,14 +663,14 @@ DIY Floor Cleaning Robot Using Arduino
 ![](https://hackster.imgix.net/uploads/attachments/929854/starter_kit_C8XqtMOVf2.png?auto=compress%2Cformat&w=140&h=140&fit=fill&bg=ffffff)
  
 
-STEMpedia evive Starter Kit
+_STEMpedia evive Starter Kit_
 
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
 
 
 
 	
-DC Motor
+_DC Motor_
 
 
 
@@ -668,7 +681,7 @@ DC Motor
 
 
 	
-Metal Servo
+_Metal Servo_
 
 
 
@@ -679,7 +692,7 @@ Metal Servo
 
 
 
-Water Pump
+_Water Pump_
 
 
 
@@ -687,21 +700,21 @@ Water Pump
 ![](https://d1xahwiwo4b49p.cloudfront.net/9396-large_default/samsung-icr18650-26f-18650-37v-2600mah-rechargeable-lithium-battery.jpg)
 
 
-Samsung 3.7V 2600 mAh Lithium Ion Battery
+_Samsung 3.7V 2600 mAh Lithium Ion Battery_
 
 
 
 ![](https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDSTYLO-MECHANSTYL202247FF22523D/0..jpg)
 
 
-Blix Box
+_Blix Box_
 
 
 
 ![](https://hackster.imgix.net/uploads/attachments/659434/61pby065esl__sx679__tNr8sYwW5D.jpg?auto=compress%2Cformat&w=140&h=140&fit=fill&bg=ffffff)
 
 
-HC-05 Bluetooth Module
+_HC-05 Bluetooth Module_
 
 
 
@@ -709,13 +722,13 @@ HC-05 Bluetooth Module
 
 
 
-Arduino Mega 2560 & Genuino Mega 2560
+_Arduino Mega 2560 & Genuino Mega 2560_
 
 
 
 
 
-### ABOUT THIS PROJECT
+##  ABOUT THIS PROJECT
 
 
 While cleaning, getting to those nasty little unreachable spaces under the beds, tables, and sofas can be a big pain. Though small but smart vacuum cleaners are now out there, who wants to spend more than 500 bucks on them when you can make one all by yourself at home under 150 bucks!
@@ -723,7 +736,7 @@ While cleaning, getting to those nasty little unreachable spaces under the beds,
 Yes, you heard us right! It IS possible for you to make your own cute little home cleaner that will scrub your floor and the walls clean with just a few clicks and taps on your Smartphone! Presenting to you the DIY easy to build Smart Cleaning Robot! Cleaning your home just got DIYfied! Happy Cleaning!
 
 
-Step 1: List of Things You Will Need:
+**Step 1**: List of Things You Will Need:
 evive
 Acrylic Part: Base Plate
 HC05 Bluetooth Module
@@ -737,7 +750,7 @@ Cable Ties
 Male to Female Jumper Cable 20cm
 
 
-Step 2: Making of the Smartphone Controlled Robot
+**Step 2**: Making of the Smartphone Controlled Robot
 
 
 Firstly, we will be focusing on making the base of the robot first. As we want our robot to be controlled by just the click on your Smartphone, we need to bring Bluetooth Module in the frame too.
@@ -767,7 +780,7 @@ Onto this plate, we will mount evive. Finally, mount Bluetooth Module onto the e
 
 
 
-Step 3:The Floor Cleaner
+**Step 3**:The Floor Cleaner
 To assemble the flood Cleaner, we need a stable platform to fix it.
 
 We will start attaching another chassis on top of the robot using Standoffs. Once done with it, keep the assembly aside.
@@ -832,7 +845,7 @@ Now attach these wheels to the Motor Shaft
 
 
 
-Step 4: Finishing It
+**Step 4**: Finishing It
 Lastly,
 
 Attach a metal servo on the bottom chassis.
@@ -856,7 +869,7 @@ And to its head, attach the elongated part of the cleaner assembly
 
 
 
-Step 5: The Secret
+**Step 5**: The Secret
 Now that we have a cloth that will clean the floor, we also need a mechanism that will spill the water on the floor to clean it.
 
 Thus, onto the chassis attach a bottle filled with water and place a water pump in it.
@@ -891,7 +904,7 @@ Finally, we have added an external source of the battery which we placed upon th
 
 
 
-Step 6: The Schematics and the Code:
+**Step 6**: The Schematics and the Code:
 Make the connection as shown below:
 
 
@@ -906,7 +919,7 @@ Our robot is Smartphone Controlled, thus you can control it using the GamePad ap
 
 
 
-Step 7: Conclusion
+**Step 7**: Conclusion
 With this, your DIY Smart Cleaning Robot is now ready to make the floor your mirror on the go!
 
 
