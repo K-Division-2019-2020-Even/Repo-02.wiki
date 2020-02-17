@@ -1,3 +1,11 @@
+# flow chart
+
+
+
+
+
+
+
 # circuit diagram
 
 
