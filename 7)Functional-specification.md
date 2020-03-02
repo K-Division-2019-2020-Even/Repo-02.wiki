@@ -1,4 +1,4 @@
-## Functional specification 
+# ## Functional specification 
 |Function |specification|
 |--------|---------|
 |Turning on the system|With the help of press button|
