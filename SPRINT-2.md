@@ -1,8 +1,10 @@
 # 1) SUBSYSTEM NAME :
 Sprinkler and Mop
 ## 2) FABRICATION PLAN :
-Sprinkler involves 1 dc motor and Mop involves 2 dc motor  
-### 3) CODE:
+Sprinkler involves 1 dc motor and Mop involves 2 dc motor 
+### PROGRAM 
+ 
+### INTEGRATED CODE FOR SPRINT 1 AND SPRINT 2:
   
 void setup() 
 
