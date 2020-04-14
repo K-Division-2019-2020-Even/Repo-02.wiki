@@ -1,7 +1,7 @@
 # 1) SUBSYSTEM NAME :
 Sprinkler and Mop
 ## 2) FABRICATION PLAN :
-Sprinkler involves 1 dc motor and Mop involves 2 dc motor 
+
 ### PROGRAM 
  
 void setup() {
