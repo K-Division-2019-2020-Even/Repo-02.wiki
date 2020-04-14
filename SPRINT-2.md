@@ -1,7 +1,8 @@
 1) SUBSYSTEM NAME :
 2) FABRICATION PLAN :
 3) CODE:
-  void setup() {
+  void setup() 
+{
   // put your setup code here, to run once:
 pinMode(13,OUTPUT);
 pinMode(12,OUTPUT);
@@ -17,14 +18,15 @@ pinMode(14,INPUT);
 Serial.begin(9600);
 }
 
-void loop() {
+void loop() 
+{
   // put your main code here, to run repeatedly:
   char a=Serial.read();
   char b=digitalRead(14);
   Serial.println(b);
   if(b==1)
   {
-  if(a=='L')//if user gives input as L the bot will move in left direction
+  if(a=='L')//if user gives input        as L the bot will move in left direction
   {  
   Serial.println(a);
   digitalWrite(13,LOW);
