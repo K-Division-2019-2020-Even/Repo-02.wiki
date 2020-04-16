@@ -1,5 +1,5 @@
 ### 1) SUBSYSTEM NAME :
-Movement and Base.
+Movement, base and obstacle detection.
 
 ### 2) CODE:
 
