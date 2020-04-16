@@ -1,10 +1,7 @@
 ### 1) SUBSYSTEM NAME :
-Mopping and water handling unit.
+Mopping and water handling 
 
-
-### 2) FABRICATION PLAN :
-
-### PROGRAM 
+### 2)PROGRAM 
  
 void setup() {
   
