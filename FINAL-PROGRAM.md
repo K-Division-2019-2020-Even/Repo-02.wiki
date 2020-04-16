@@ -1,6 +1,4 @@
-### 1) SUBSYSTEM NAME
- 
- Casing and User Interface 
+
 
 ### Code for Whole project
 
