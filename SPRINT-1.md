@@ -1,7 +1,7 @@
 ### 1) SUBSYSTEM NAME :
 Movement and casing .
-### 2) FABRICATION PLAN :
-### 3) CODE:
+
+### 2) CODE:
 
 void setup() 
 {
