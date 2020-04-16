@@ -151,7 +151,7 @@ else if(b==0)
 
 {
  
-if(a=='Z')//if user gives input as Z the bot will stop moveing  
+if(a=='Z')//if user gives input as Z the bot will stop moving 
 
 {
   
@@ -183,7 +183,7 @@ digitalWrite(7,LOW);
  
 }
  
-else if(a=='M')//if user gives input as M than Mops starts moving that is one mop in clockwise and other in anticlockwise direction
+else if(a=='M')//if user gives input as M then Mops start moving that is one mop in clockwise and other in anticlockwise direction
  
 {
   
@@ -199,7 +199,7 @@ digitalWrite(3,HIGH);
  
 }
  
-else if(a=='W')//if user gives input as W than sprinkler starts sprinkling
+else if(a=='W')//if user gives input as W then sprinkler starts sprinkling
  
 {
   
