@@ -86,7 +86,7 @@ else if(b==0)
 
 {
 
- if(a=='Z')//if user gives input as Z the bot will stop moveing  
+ if(a=='Z')//if user gives input as Z the bot will stop moving  
 
 {
 
@@ -118,7 +118,7 @@ else if(a=='S')//if user gives input as S the bot will start
 
  }
 
- else if(a=='M')//if user gives input as M than Mops starts moving that is one mop in clockwise 
+ else if(a=='M')//if user gives input as M then Mops start moving that is one mop in clockwise 
 and other in anticlockwise direction
 
  {
@@ -135,7 +135,7 @@ and other in anticlockwise direction
 
  }
 
- else if(a=='W')//if user gives input as W than sprinkler starts sprinkling
+ else if(a=='W')//if user gives input as W then sprinkler starts sprinkling
 
  {
 
