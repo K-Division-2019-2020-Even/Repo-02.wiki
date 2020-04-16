@@ -5,7 +5,7 @@
 
 |Sl.no|Name|USN|Roll no|
 |-----|----|---|-------|
-|1||01FE19BCS|1113|
-|2||01FE19BCS|1128|
+|1|Keerti Jituri |01FE19BCS105|1113|
+|2|Jyoti Rathod|01FE19BCS121|1128|
 |3|Likhith k|01FE19BEC132|1141|
 |4|Manoj p|01FE19BEC138|1147|
