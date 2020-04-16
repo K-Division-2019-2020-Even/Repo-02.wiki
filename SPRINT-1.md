@@ -74,7 +74,7 @@ else if(b==0)
 
 {
 
- if(a=='Z')//if user gives input as Z the bot will stop moveing  
+ if(a=='Z')//if user gives input as Z the bot will stop moving 
 
 {
 
